@@ -1,14 +1,14 @@
 {
   "username": "Vinayak1337",
-  "updatedAt": "2026-11-30T08:10:53.041Z",
+  "updatedAt": "2026-12-01T01:55:13.560Z",
   "since": "2017-12-03",
   "streak": {
-    "current": 0,
+    "current": 2,
     "longest": 90,
     "longestStart": "2026-07-31",
     "longestEnd": "2026-10-28",
-    "total": 17392,
-    "activeDays": 1042
+    "total": 17720,
+    "activeDays": 1046
   },
   "totalCommits": 5995,
   "totalReviews": 2,
